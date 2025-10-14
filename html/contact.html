@@ -6,8 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script src='https://kit.fontawesome.com/a076d05399.js'></script>
     <link rel="stylesheet" href="../css/style.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-  
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css"
         integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2" crossorigin="anonymous">
     <script src="https://code.jquery.com/jquery-1.10.2.js"></script>
@@ -87,52 +88,67 @@
                         </div>
                     </div>
 
-              
-<hr>
-                <form  name="contact"  action="/success.html" method="POST" data-netlify="true">
-                    <div class="mb-3">
-                        <label for="name" class="form-label">Your name</label>
-                        <input type="text" class="form-control" id="name" name="name"required>
 
-                    </div>
-                    <div class="mb-3">
-                        <label for="email" class="form-label">Email address</label>
-                        <input type="email" class="form-control" id="email" aria-describedby="emailHelp"name="email" required>
-                    </div>
-                    <div class="mb-3">
-                        <label for="phone" class="form-label">Phone number</label>
-                        <input type="number" class="form-control" id="phone" name="phone"required>
-                    </div>
-                    <div class="mb-3">
-                        <label for="participantName" class="form-label">Participant's First Name</label>
-                        <input type="text" class="form-control" id="participantName" name="participantName">
-                    </div>
-                    <div class="mb-3">
+                    <hr>
+                    <form name="contact" action="/success.html" method="POST" data-netlify="true">
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Your name</label>
+                            <input type="text" class="form-control" id="name" name="name" required>
+
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email address</label>
+                            <input type="email" class="form-control" id="email" aria-describedby="emailHelp"
+                                name="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="phone" class="form-label">Phone number</label>
+                            <input type="number" class="form-control" id="phone" name="phone" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="participantName" class="form-label">Participant's First Name</label>
+                            <input type="text" class="form-control" id="participantName" name="participantName">
+                        </div>
+                        <div class="mb-3">
                             <label for="ageGroup" class="form-label">Participant age group</label>
-                        <select id="ageGroup" class="form-select" name="ageGroup">
-                            <option selected disabled>Choose here</option>
-                            <option value="1">One</option>
-                            <option value="2">Two</option>
-                            <option value="3">Three</option>
-                        </select>
-                    </div>
-                    <div class="mb-3">
-                        <label for="classLocation" class="form-label">Class Location</label>
-                        <select id="classLocation"class="form-select" name="location">
-                            <option selected disabled>Choose here</option>
-                            <option value="Chingford">Chingford</option>
-                            <option value="Barkingside">Barkingside</option>
-                        </select>
-                    </div>
-                    <div class="mb-3 form-check">
-                        <input type="checkbox" class="form-check-input" id="privacyPolicyCheck" name="privacyPolicyCheck">
-                        <label class="form-check-label" for="privacyPolicyCheck"> Confirm to  <a data-toggle="modal" data-target="#datainfo"
-                        style="text-decoration:underline;     color: rgb(104, 134, 241); cursor: pointer; ">privacy policy
-                    </a></label>
-                    </div>
-                    <button type="submit" class="btn btn-primary" required>Submit</button>
-                </form>
-                  </div>
+                            <select id="ageGroup" class="form-select" name="ageGroup">
+                                <option selected disabled>Choose here</option>
+                                <option value="age4to7">Age 4 to 7</option>
+                                <option value="age8to11">Age 8 to 11</option>
+                                <option value="age12to14">Age 12 +</option>
+                                <option value="adult">Adult</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="classLocation" class="form-label">Class Location</label>
+                            <select id="classLocation" class="form-select" name="location">
+                                <option selected disabled>Choose here</option>
+                                <option value="Chingford">Chingford</option>
+                                <option value="Barkingside">Barkingside</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="preferredContact" class="form-label">Preferred method of contact</label>
+                            <select id="preferredContact" class="form-select" name="preferredContact" required>
+                                <option selected disabled>Choose here</option>
+                                <option value="phoneCall">Phone Call</option>
+                                <option value="textMessage">Text Message</option>
+                                <option value="whatsapp">Whatsapp</option>
+                                <option value="email">Email</option>
+                            </select>
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="privacyPolicyCheck"
+                                name="privacyPolicyCheck">
+                            <label class="form-check-label" for="privacyPolicyCheck"> Confirm to <a data-toggle="modal"
+                                    data-target="#datainfo"
+                                    style="text-decoration:underline;     color: rgb(104, 134, 241); cursor: pointer; ">privacy
+                                    policy
+                                </a></label>
+                        </div>
+                        <button type="submit" class="btn btn-primary" required>Submit</button>
+                    </form>
+                </div>
                 <br><br>
                 <br>
                 <div class="row justify-content-center">
@@ -153,19 +169,19 @@
 
             $("#footer-placeholder").load("footer.html");
             const handleSubmit = event => {
-  event.preventDefault();
+                event.preventDefault();
 
-  const myForm = event.target;
-  const formData = new FormData(myForm);
+                const myForm = event.target;
+                const formData = new FormData(myForm);
 
-  fetch("/", {
-    method: "POST",
-    headers: { "Content-Type": "application/x-www-form-urlencoded" },
-    body: new URLSearchParams(formData).toString()
-  })
-    .then(() => navigate("/html/success.html"))
-    .catch(error => alert(error));
-};
+                fetch("/", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/x-www-form-urlencoded" },
+                    body: new URLSearchParams(formData).toString()
+                })
+                    .then(() => navigate("/html/success.html"))
+                    .catch(error => alert(error));
+            };
         </script>
 
         <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
