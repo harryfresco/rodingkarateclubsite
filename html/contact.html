@@ -152,7 +152,20 @@
         <script>
 
             $("#footer-placeholder").load("footer.html");
+            const handleSubmit = event => {
+  event.preventDefault();
 
+  const myForm = event.target;
+  const formData = new FormData(myForm);
+
+  fetch("/", {
+    method: "POST",
+    headers: { "Content-Type": "application/x-www-form-urlencoded" },
+    body: new URLSearchParams(formData).toString()
+  })
+    .then(() => navigate("/success"))
+    .catch(error => alert(error));
+};
         </script>
 
         <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
